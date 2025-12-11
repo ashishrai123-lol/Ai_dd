@@ -14,7 +14,7 @@ function logout(){
 }
 async function sendMessage(){
  let u=localStorage.getItem("currentUser");
- let key=localStorage.getItem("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"+u);
+ let key=localStorage.getItem("openai apikey_"+u);
  let m=document.getElementById("msgInput").value;
  if(!m)return;
  let box=document.getElementById("chatBox");
