@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>AI App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage">
+<h2>Login</h2>
+<input id="username" placeholder="Username">
+<input id="apiKey" placeholder="OpenAI API Key">
+<button onclick="login()">Login</button>
+</div>
+
+<div id="chatPage" style="display:none;">
+<h2>AI Chat</h2>
+<div id="chatBox"></div>
+<input id="msgInput" placeholder="Message">
+<button onclick="sendMessage()">Send</button>
+<br><br>
+<button onclick="startCamera()">Camera</button>
+<video id="camera" autoplay playsinline></video>
+<br><br>
+<button onclick="scanQR()">QR Scan</button>
+<video id="qrVideo" autoplay playsinline></video>
+<br><br>
+<button onclick="backup()">Backup Chat</button>
+<button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
